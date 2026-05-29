@@ -1,0 +1,17 @@
+init_config:
+
+instances:
+  - host: localhost
+    port: 5432
+    username: datadog
+    password: datadog_monitoring
+    dbname: dsm_demo
+    dbm: true
+    collect_schemas:
+      enabled: true
+    query_metrics:
+      enabled: true
+    query_samples:
+      enabled: true
+    query_activity:
+      enabled: true
